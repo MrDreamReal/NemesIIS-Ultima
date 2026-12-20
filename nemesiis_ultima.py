@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 r"""
-NemesIIS Ultima v7 — CVE-2026-142748
+NemesIIS Ultima  — CVE-2026-142748
 =====================================
 
 v7 fixes:
