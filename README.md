@@ -157,4 +157,3 @@ Credits
 
 License
 
-MIT — see LICENSE
