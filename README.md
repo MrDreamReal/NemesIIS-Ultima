@@ -123,4 +123,38 @@ have the legal authorization to test the target system.
 
 
 
+Subcommands
+Subcommand	Purpose
+check	Detect only
+exec	Run one command
+shell	Interactive loop
+run	Upload + execute a binary
+rev	Reverse shell
+bind	Bind shell
+recon	One-shot enumeration
+upload	Chunked file upload
+download	Base64 file download
+persist	Scheduled task / registry
+escalate	GodPotato → SYSTEM
+loot	SAM / SYSTEM / SECURITY / NTDS.dit
+audit	Patch level detection
+scan	Mass scan
+Search queries
 
+See SEARCH_QUERIES.md for Shodan, FOFA, Censys, ZoomEye, Google dorks, and nuclei.
+Authorized use
+
+This tool is for authorized security testing only. Use it against systems you own or have written authorization to test. Unauthorized use against third-party systems is illegal under the CFAA, UK CMA, and equivalent laws worldwide.
+
+You are responsible for ensuring you have authorization before using this tool against any system.
+Credits
+
+    Searchlight Cyber — vulnerability chain analysis
+
+    dinosn — original PoC
+
+    AabyssZG — WinSxS path table
+
+License
+
+MIT — see LICENSE
